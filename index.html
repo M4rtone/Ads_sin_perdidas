@@ -493,7 +493,7 @@ main,.ft{position:relative;z-index:2}
   $('#sectors').innerHTML = sectors.map((s,i) => `<div class="sector rv d${i}"><svg viewBox="0 0 48 48">${ico[s[0]]}</svg><div><b>${s[1]}</b><span>${s[2]}</span></div></div>`).join('');
 
   /* logos de clientes: archivos en assets/clientes/ (monocromo, horizontal) */
-  const clients = [["sanitarios-juan-y-luis","Sanitarios Juan y Luis"],["aiken-control","Aiken Control"],["cek-bike-fit","CEK Bike Fit"],["fagan-construcciones","Fagan Construcciones"],["eco-green-group","Eco Green Group"],["makrocorp","Makrocorp"]];
+  const clients = [["sanitarios-juan-y-luis","Sanitarios Juan y Luis"],["aiken-control","Aiken Control"],["cek-bike-fit","CEK Bike Fit"],["fagan-construcciones","Fagan Construcciones"],["eco-green-group","Eco Green Group"],["makrocorp","Makrocorp"],["laboratorio-de-la-marcha","Laboratorio de la Marcha"],["mn","MN"]];
   const tile = c => `<div class="logo-t"><img src="assets/clientes/${c[0]}.png" alt="${c[1]}" loading="lazy"></div>`;
   const row1 = clients.map(tile).join(''), row2 = [...clients].reverse().map(tile).join('');
   $('#m1').innerHTML = row1 + row1 + row1;
