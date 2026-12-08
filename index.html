@@ -139,11 +139,14 @@ p{margin:0}
 
 /* clientes */
 .clients{padding:clamp(70px,9vw,120px) 0;background:linear-gradient(180deg,var(--bg),#151811 50%,var(--bg))}
-.marq{display:flex;gap:14px;width:max-content;animation:marq 40s linear infinite;margin-top:14px}
+.marq{display:flex;gap:0;width:max-content;animation:marq 40s linear infinite;margin-top:14px}
 .marq.rev{animation-direction:reverse}
 .clients:hover .marq{animation-play-state:paused}
-.logo-t{width:210px;height:104px;border-radius:18px;background:#0c0d0a;border:1px dashed rgba(245,245,237,.2);display:grid;place-items:center;color:rgba(245,245,237,.35);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-@keyframes marq{to{transform:translateX(-50%)}}
+.logo-t{flex:none;margin-right:14px;width:240px;height:110px;border-radius:18px;background:#0c0d0a;border:1px solid var(--line);display:grid;place-items:center;padding:22px 28px;transition:border-color .3s,background .3s}
+.logo-t img{max-width:100%;max-height:52px;width:auto;height:auto;opacity:.5;transition:opacity .3s}
+.logo-t:hover{border-color:rgba(181,224,58,.45);background:#12140e}
+.logo-t:hover img{opacity:1}
+@keyframes marq{to{transform:translateX(calc(-100% / 3))}}
 .fadeedge{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
 
 /* postura */
@@ -264,7 +267,8 @@ main,.ft{position:relative;z-index:2}
   .track__bar{display:none}
   .diff{grid-template-columns:minmax(0,1fr)}
   .ft__grid{grid-template-columns:minmax(0,1fr)}
-  .logo-t{width:160px;height:84px}
+  .logo-t{width:180px;height:88px;padding:18px 20px}
+  .logo-t img{max-height:42px}
   .sectors{grid-template-columns:minmax(0,1fr)}
   .sector{aspect-ratio:auto;min-height:150px;gap:18px}
   .pill .btn{padding:0 16px}
@@ -488,10 +492,12 @@ main,.ft{position:relative;z-index:2}
   const sectors = [["salud","Salud","Turnos, consultas y confianza."],["obra","Construcción","Proyectos que se deciden con tiempo."],["hotel","Hotelería y alojamientos","Reservas directas y bien atendidas."],["gastro","Gastronomía","Presencia diaria y clientes que vuelven."]];
   $('#sectors').innerHTML = sectors.map((s,i) => `<div class="sector rv d${i}"><svg viewBox="0 0 48 48">${ico[s[0]]}</svg><div><b>${s[1]}</b><span>${s[2]}</span></div></div>`).join('');
 
-  /* logos de clientes: reemplazar por <img src="assets/clientes/archivo.png" alt="Nombre"> */
-  const logos = Array.from({length:8}, () => '<div class="logo-t">Logo cliente</div>').join('');
-  $('#m1').innerHTML = logos + logos;
-  $('#m2').innerHTML = logos + logos;
+  /* logos de clientes: archivos en assets/clientes/ (monocromo, horizontal) */
+  const clients = [["sanitarios-juan-y-luis","Sanitarios Juan y Luis"],["aiken-control","Aiken Control"],["cek-bike-fit","CEK Bike Fit"],["fagan-construcciones","Fagan Construcciones"],["eco-green-group","Eco Green Group"],["makrocorp","Makrocorp"]];
+  const tile = c => `<div class="logo-t"><img src="assets/clientes/${c[0]}.png" alt="${c[1]}" loading="lazy"></div>`;
+  const row1 = clients.map(tile).join(''), row2 = [...clients].reverse().map(tile).join('');
+  $('#m1').innerHTML = row1 + row1 + row1;
+  $('#m2').innerHTML = row2 + row2 + row2;
 
   const method = [
     ["Entender","Antes de diseñar, publicar o invertir en publicidad, analizamos cómo funciona tu negocio.",["El funcionamiento de la empresa","Productos y servicios","Público objetivo","Problemas comerciales","Diferenciales","Objetivos de crecimiento","Procesos de atención y venta"]],
