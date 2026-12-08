@@ -295,7 +295,6 @@ main,.ft{position:relative;z-index:2}
     <a href="#servicios">Servicios</a>
     <a href="#proceso">Proceso</a>
     <a href="#sectores">Sectores</a>
-    <a href="#estudio">Estudio</a>
   </nav>
   <a class="btn btn--lima" href="#contacto">Contanos tu caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
 </header>
@@ -311,7 +310,6 @@ main,.ft{position:relative;z-index:2}
   <a href="#servicios">Servicios</a>
   <a href="#proceso">Proceso</a>
   <a href="#sectores">Sectores</a>
-  <a href="#estudio">Estudio</a>
   <a href="#contacto">Contacto</a>
 </div>
 
@@ -428,20 +426,6 @@ main,.ft{position:relative;z-index:2}
   </div>
 </section>
 
-<section class="sec" id="estudio" data-sec>
-  <div class="wrap team">
-    <div class="rv">
-      <div class="kick">El estudio</div>
-      <div class="team__big">Agustín<br><span>+</span> Juani</div>
-      <p>Un estudio creativo con atención personalizada. Trabajamos especialmente en publicidad digital y desarrollo de sitios web, con un sistema propio de producción de contenido.</p>
-    </div>
-    <div class="rv d2">
-      <div class="kick">Lo que nos diferencia</div>
-      <div class="diff" id="diff"></div>
-    </div>
-  </div>
-</section>
-
 <section class="sec cta" id="contacto" data-sec>
   <div class="panel">
     <div class="kick rv">Hablemos</div>
@@ -460,7 +444,7 @@ main,.ft{position:relative;z-index:2}
   <div class="ft__grid">
     <div><p class="ft__claim">Entender antes de hacer.<span>Estudio creativo</span></p></div>
     <div><h4>Servicios</h4><ul><li><a href="#servicios">Atraer</a></li><li><a href="#servicios">Convertir</a></li><li><a href="#servicios">Medir</a></li></ul></div>
-    <div><h4>Estudio</h4><ul><li><a href="#proceso">Proceso</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#estudio">Nosotros</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div><h4>Estudio</h4><ul><li><a href="#proceso">Proceso</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
     <div><h4>Seguinos</h4><ul><li><a href="https://www.instagram.com/adsinperdidas/" target="_blank" rel="noopener">Instagram · @adsinperdidas</a></li></ul></div>
   </div>
   <div class="ft__mark" id="mark"><img src="assets/ads-blanco.png" alt="" width="800" height="308"></div>
@@ -508,8 +492,6 @@ main,.ft{position:relative;z-index:2}
   $('#mstage').innerHTML = method.map((m,i) => `<article class="mcard"><div class="mcard__n">0${i+1}</div><h3>${m[0]}</h3><p>${m[1]}</p><div class="chips">${m[2].map(c=>`<span class="chip">${c}</span>`).join('')}</div>${i===0?'<div class="arrow">La estrategia precede a la ejecución</div>':''}</article>`).join('');
   $('#mbar').innerHTML = method.map((m,i) => `<button type="button" data-i="${i}"><span>0${i+1}</span><span>${m[0]}</span></button>`).join('');
 
-  const diff = ["Atención personalizada","Estrategia previa a la ejecución","Planificación organizada","Contenido y publicidad integrados","Análisis de resultados","Optimización continua","Herramientas tecnológicas","Acompañamiento al cliente"];
-  $('#diff').innerHTML = diff.map(d => `<div>${d}</div>`).join('');
 
   $('#yr').textContent = new Date().getFullYear();
 
