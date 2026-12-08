@@ -38,6 +38,9 @@ p{margin:0}
 .btn:hover svg{transform:translateX(4px)}
 .btn--lima{background:var(--lima);color:var(--negro);border-color:var(--lima);box-shadow:0 0 0 0 rgba(181,224,58,.5)}
 .btn--lima:hover{box-shadow:0 0 34px rgba(181,224,58,.45);transform:translateY(-2px)}
+.btn--line{border-color:var(--lima);color:var(--lima);background:rgba(181,224,58,.08);box-shadow:0 0 0 1px rgba(181,224,58,.25),0 0 22px rgba(181,224,58,.18);animation:glow 2.6s ease-in-out infinite}
+.btn--line:hover{background:var(--lima);color:var(--negro);box-shadow:0 0 34px rgba(181,224,58,.5);transform:translateY(-2px);animation:none}
+@keyframes glow{50%{box-shadow:0 0 0 1px rgba(181,224,58,.5),0 0 34px rgba(181,224,58,.35)}}
 .btn--ghost:hover{background:rgba(245,245,237,.08)}
 .btn:focus-visible,a:focus-visible{outline:2px solid var(--lima);outline-offset:3px}
 .tag{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
@@ -339,13 +342,13 @@ main,.ft{position:relative;z-index:2}
         <h3>No te<br>encuentran.</h3>
         <p>Si tu negocio no aparece frente a las personas correctas, no hay conversación posible. Ni la mejor oferta se vende si nadie la ve.</p>
         <div class="tags"><span class="tag">Meta Ads</span><span class="tag">Contenido</span><span class="tag">Redes</span></div>
-        <a class="btn btn--ghost" href="#servicios">Atraer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line" href="#servicios">Atraer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="rv d2">
         <h3>Te encuentran.<br>Pero no te eligen.</h3>
         <p>Las visitas llegan y se pierden en el camino: un sitio confuso, una consulta sin respuesta, un seguimiento que nunca pasa.</p>
         <div class="tags"><span class="tag">Sitios web</span><span class="tag">Landing pages</span><span class="tag">CRM</span><span class="tag">Automatización</span></div>
-        <a class="btn btn--ghost" href="#servicios">Convertir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line" href="#servicios">Convertir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </div>
